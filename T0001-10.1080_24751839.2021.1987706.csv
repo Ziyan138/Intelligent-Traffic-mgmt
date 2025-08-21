@@ -1,0 +1,8 @@
+"Factor/abbreviation","Device","Sampling rate (Hz)"
+"Electrocardiogram (ECGchest)","RespiBAN","700"
+"Three-axis accelerometer/Chest-device (ACCchestx, ACCchesty, ACCchestz)","RespiBAN",""
+"Respiration (Resp)","RespiBAN",""
+"Blood volume pressure (BVP)","Empatica E4","64"
+"Three-axis accelerometer/Wrist-device (ACCwristx, ACCwristy, ACCwristz)","Empatica E4","32"
+"Electrodermal activity (EDA)","Empatica E4","4"
+"Body temperature (TEMP)","Empatica E4",""
